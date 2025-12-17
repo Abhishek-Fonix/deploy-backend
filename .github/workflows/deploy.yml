@@ -58,7 +58,7 @@ jobs:
           echo "Logged in to GHCR"
           
           # Pull latest Docker images
-          docker compose pull backend
+          docker compose pull api
           echo "Docker images pulled"
           
           # Bring containers up
