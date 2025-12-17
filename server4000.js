@@ -3,7 +3,7 @@ const app = express();
 
 app.get('/api/status', (req, res) => {
   res.json({
-    server: process.env.HOSTNAME,
+    server: `You are connected successfully to ${process.env.HOSTNAME}`,
     port: 4000,
     time: new Date()
   });
